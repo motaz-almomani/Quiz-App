@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
 
-class AppConstants {
-  static const String appTitle = 'Simple Quiz App';
 
-  static const Color primary = Color(0xFF6A1B9A);
-  static const Color primaryDark = Color(0xFF4A148C);
+const Color primaryButtonColor = Color(0xFF9087E5);
+
+
+class AppConstants {
+  static const Color buttonColor = Color(0xFF9087E5);
+  static const String appTitle = 'Mathivo';
+  static const Color primary = Color(0xFF041855);
+  static const Color primaryDark = Color(0xFFE6E1EC);
   static const Color background = Color(0xFFF7F4FA);
 }
+
